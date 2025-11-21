@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Recordings and Audio Files
+trunk-recorder/recordings/
+*.wav
+*.m4a
+
+# Configuration Files (contain sensitive data)
+trunk-recorder/config.json
+transcription-service/.env
+matrix-portal/secrets.py
+
+# CSV files (may contain sensitive talkgroup info)
+trunk-recorder/*.csv
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Whisper Model Cache
+~/.cache/whisper/
+
+# Test files
+test_audio/
+*.tmp

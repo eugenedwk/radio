@@ -1,0 +1,38 @@
+{
+  "sources": [{
+    "center": 854000000,
+    "rate": 2048000,
+    "driver": "rtlsdr",
+    "device": "0",
+    "error": 0,
+    "gain": 40,
+    "digitalRecorders": 2,
+    "debugRecorders": 0,
+    "agc": false
+  }],
+  "systems": [{
+    "control_channels": [854462500],
+    "type": "p25",
+    "talkgroupsFile": "talkgroups.csv",
+    "unitTagsFile": "unit_tags.csv",
+    "shortName": "myradio",
+    "audioArchive": true,
+    "transmissionArchive": false,
+    "callLog": true,
+    "recordUnknown": true,
+    "recordUndefined": true,
+    "hideEncrypted": false,
+    "hideUnknownTalkgroups": false,
+    "minDuration": 0.5,
+    "minTransmissionDuration": 0.5,
+    "compressWav": false
+  }],
+  "callTimeout": 3,
+  "logLevel": "info",
+  "captureDir": "./recordings",
+  "uploadServer": "",
+  "controlWarnRate": 10,
+  "controlRetuneLimit": 0,
+  "statusServer": "http://localhost:3000/api/trunk-recorder-calls",
+  "broadcastifyCallsServer": ""
+}
